@@ -23,3 +23,8 @@ Computational fluid dynamics analysis of airflow around a 3D circular cylinder, 
 **Module:** Aerodynamics and Computational Analysis
 
 **Year:** Year 4 (2026–2027)
+
+
+**Simulation Files**
+
+Download the complete ANSYS project archive (265 MB) from [Release v1.0](https://github.com/155840/CFD-Cylinder-Flow-Validation/releases/tag/v1.0). See the [CFD folder](CFD/README.md) for instructions on opening the project.
